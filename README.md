@@ -8,6 +8,14 @@ A one-line late-for-work excuse, printed by a tiny TypeScript program. Entered f
 
 > Sorry I'm late — my alarm and I had a disagreement about what "morning" means, and it won by sleeping in.
 
+## Why this line
+
+The joke is a disagreement over what "morning" actually means. The alarm believes morning starts the moment it rings; the sleeper believes morning starts whenever they feel like getting up. The alarm "wins" the argument not by being right, but by sleeping in itself — it gives up first, so there is nobody left awake to enforce the schedule. It is an excuse that admits the fault while blaming the referee.
+
+## How it works
+
+There is exactly one statement: a single `console.log` that prints the excuse. No dependencies, no arguments, no configuration. `main.ts` holds the line and nothing else — run it and the excuse appears on stdout, then the program exits.
+
 ## Run it
 
 ```sh
